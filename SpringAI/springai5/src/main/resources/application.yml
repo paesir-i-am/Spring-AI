@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: springai5
+
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+
+  # Groq 설정
+groq:
+  api-key: ${GROQ_API_KEY}
+
+
+
