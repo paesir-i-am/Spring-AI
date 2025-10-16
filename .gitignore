@@ -1,0 +1,49 @@
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+.history/
+
+# Java / Maven / Gradle
+target/
+build/
+out/
+.gradle/
+.settings/
+.project
+.classpath
+.metadata/
+
+# Eclipse workspace metadata inside repo (should not be committed)
+book-spring-ai/projects/.metadata/
+
+# Node / frontend
+node_modules/
+dist/
+
+# .NET
+bin/
+obj/
+
+# Docker image/tarballs
+*.tar
+
+# ML models and large binaries
+*.onnx
+*.pt
+*.pth
+*.h5
+
+# Archives
+*.zip
+*.7z
+*.rar
+*.gz
+*.bz2
+*.xz
+
+# Caches
+*.log
+*.tmp
+*.cache/
+
