@@ -47,3 +47,6 @@ obj/
 *.tmp
 *.cache/
 
+# Local env files
+.env
+**/.env
